@@ -1,0 +1,49 @@
+name = " "
+question = "Will I get 30 codecademy diplomas in 4 months?"
+answer = " "
+import random
+random_number = random.randint(1, 11)
+if random_number == 1:
+  answer = "Yes - definitely"
+  
+elif random_number == 2:
+  answer = "It is decidedly so"
+  
+elif random_number == 3:
+  answer = "Without a doubt"
+  
+elif random_number == 4:
+  answer = "Reply hazy, try again"
+
+elif random_number == 5:
+  answer = "Ask again later"
+  
+elif random_number == 6:
+  answer = "Better not tell you now"
+ 
+elif random_number == 7:
+  answer = "My sources say so"
+  
+elif random_number == 8:
+  answer = "Outlook not so good"
+  
+elif random_number == 9:
+  answer = "Very doubtful"
+
+elif random_number == 10:
+  answer = "Try your chances again"
+
+elif random == 11:
+  answer = "I decline to say yes or no"
+ 
+else: 
+  answer = "Error"
+  
+
+if name == " ":
+  print(question)
+  print("Magic 8-Ball's" + " answer: " + answer)
+else:
+  print(name + " asks: " + question)
+  print("Magic 8-Ball's " + " answer " + answer)
+
